@@ -1,0 +1,1 @@
+Sprint opposite contact example
