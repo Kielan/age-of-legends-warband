@@ -1,0 +1,1 @@
+Cultist Archer model assets.
