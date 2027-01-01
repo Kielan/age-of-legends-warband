@@ -1,0 +1,1 @@
+Fiend knight model asset.
